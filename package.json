@@ -1,0 +1,32 @@
+{
+  "name": "warped-apogee",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:api": "node src/api/server.js",
+    "start:worker": "node src/worker/index.js",
+    "dev:api": "nodemon src/api/server.js | pino-pretty",
+    "dev:worker": "nodemon src/worker/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch-logs": "^3.997.0",
+    "@aws-sdk/client-ses": "^3.997.0",
+    "@prisma/client": "^6.19.2",
+    "bullmq": "^5.70.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pino-http": "^11.0.0",
+    "prisma": "^6.19.2",
+    "redis": "^5.11.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "pino-pretty": "^13.1.3"
+  }
+}
